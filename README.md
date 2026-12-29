@@ -388,7 +388,7 @@ curl -X DELETE http://localhost:3000/api/domain/deleteDomain \
 - **Deletes are not fully scoped to the owner.** Any signed-in user can remove another user's Redis entry by name. The PostgreSQL row is protected.
 - **Input is checked only in the browser.** The server accepts any name, type, target or TTL.
 - **Failed sign-ins look successful.** The verification page always shows its success message, then returns the user to the login page.
-- **Branding is unfinished.** Some pages still say "NestDNS" or show an "ED" logo, and the header loads a placeholder logo from another site.
+- **Branding is unfinished.** The sign-in pages still show an "ED" logo, and the header and footer load a placeholder logo from another site.
 
 ## Contributing
 
