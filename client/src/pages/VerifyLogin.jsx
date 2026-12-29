@@ -175,7 +175,7 @@ const VerifyLogin = () => {
 
         {/* Footer Message */}
         <p className="text-center text-sm text-gray-500 mt-6">
-          Secured by EdgeDNS Authentication
+          Secured by NestDNS Authentication
         </p>
       </div>
 

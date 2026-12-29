@@ -102,7 +102,7 @@ redis> GET app.example.com
                   <div className="w-3 h-3 rounded-full bg-[#F59E0B]"></div>
                   <div className="w-3 h-3 rounded-full bg-[#10B981]"></div>
                   <span className="text-xs text-gray-500 ml-auto">
-                    edgedns-cli
+                    NestDNS-cli
                   </span>
                 </div>
 
