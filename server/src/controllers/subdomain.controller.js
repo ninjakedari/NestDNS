@@ -1,5 +1,5 @@
-import redis from "../db/redisDb";
-import { prisma } from "../db/sqlDB";
+import redis from "../db/redisDb.js";
+import { prisma } from "../db/sqlDB.js";
 
 export async function registerSubdomainData(req, res) {
   const { subdomain, data } = req.body;

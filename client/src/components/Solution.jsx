@@ -129,7 +129,7 @@ const Solution = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-black mb-4 text-gray-900">
-            Meet <span className="text-blue-600">EdgeDNS</span>
+            Meet <span className="text-blue-600">NestDNS</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             A lightweight DNS-style routing service built on Redis. Instant

@@ -1,11 +1,11 @@
 import { Router } from "express";
-import { verifyJwt } from "../middleware/verifyJwt";
-import { deleteSubdomainData, getSubdomainData, registerSubdomainData } from "../controllers/subdomain.controller";
+import { verifyJwt } from "../middleware/verifyJwt.js";
+import { deleteSubdomainData, getSubdomainData, registerSubdomainData } from "../controllers/subdomain.controller.js";
 
 const router = Router()
 
 router.post("/register", verifyJwt, registerSubdomainData)
-router.post("/listDomains", verifyJwt, getSubdomainData)
-router.post("/deleteDomain", verifyJwt, deleteSubdomainData)
+router.get("/listDomains", verifyJwt, getSubdomainData)
+router.delete("/deleteDomain", verifyJwt, deleteSubdomainData)
 
 export default router;

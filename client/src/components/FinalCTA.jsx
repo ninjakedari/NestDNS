@@ -15,7 +15,7 @@ const FinalCTA = () => {
       <div className="relative z-10 max-w-3xl mx-auto text-center">
         {/* Main CTA */}
         <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black mb-6 leading-[1.1] text-gray-900">
-          Ready to Ship with <span className="text-gray-400">EdgeDNS</span>?
+          Ready to Ship with <span className="text-gray-400">NestDNS</span>?
         </h2>
 
         <p className="text-lg sm:text-xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed">
