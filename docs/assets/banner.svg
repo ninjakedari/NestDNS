@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">NestDNS</title>
+  <desc id="d">NestDNS: DNS at the Speed of Redis. A subdomain record maps to a target.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="148" font-size="76" font-weight="800" fill="#ffffff">NestDNS</text>
+    <text x="66" y="196" font-size="27" fill="#dbeafe">DNS at the Speed of Redis</text>
+  </g>
+  <g font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="21">
+    <rect x="650" y="64" width="486" height="52" rx="10" fill="#ffffff" fill-opacity=".14"/>
+    <text x="672" y="97" fill="#ffffff">api.pawpick.store</text>
+    <text x="1114" y="97" fill="#bfdbfe" text-anchor="end">A</text>
+    <path d="M893 124v44m-9-10 9 10 9-10" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="180" width="486" height="52" rx="10" fill="#ffffff"/>
+    <text x="672" y="213" fill="#1e3a8a">192.0.2.10</text>
+    <text x="1114" y="213" fill="#2563eb" text-anchor="end">ttl 3600</text>
+  </g>
+</svg>

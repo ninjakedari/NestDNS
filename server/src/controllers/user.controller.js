@@ -1,4 +1,6 @@
 import jwt from "jsonwebtoken";
+import axios from "axios";
+import { prisma } from "../db/sqlDB.js";
 
 export function generateToken(userId) {
   const accessToken = jwt.sign({ userId }, process.env.JWT_SECRET, {
@@ -22,7 +24,7 @@ export async function googleAuthCallback(req, res) {
     const tokenRes = await axios.post(
       "https://oauth2.googleapis.com/token",
       {
-        code: authCode,
+        code,
         client_id: process.env.GOOGLE_CLIENT_ID,
         client_secret: process.env.GOOGLE_CLIENT_SECRET,
         redirect_uri: process.env.GOOGLE_CALLBACK_URL,
@@ -73,7 +75,7 @@ export async function createOAuthUser(profile) {
       message = "User created successfully";
     }
 
-    const { accessToken } = generateToken(usr.id.toString());
+    const { accessToken } = generateToken(user.id.toString());
     return { user, accessToken, message };
   } catch (error) {
     console.error("OAuth User Creation Failed", {
